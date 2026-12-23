@@ -1,0 +1,32 @@
+# Secrets and environment (commit .env.example instead)
+.env
+.env.*
+!.env.example
+
+# Dependencies (rebuilt with composer install)
+/vendor/
+
+# Runtime files CodeIgniter writes (import reviews live under cache/)
+application/cache/*
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+
+# Test and tooling output
+.phpunit.result.cache
+.phpunit.cache/
+/tests/results/
+/coverage/
+
+# Local dumps, backups and deploy builds
+/database/dumps/
+/build/
+*.zip
+*.bak
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
